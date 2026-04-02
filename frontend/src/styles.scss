@@ -1,0 +1,64 @@
+@import '@angular/material/prebuilt-themes/indigo-pink.css';
+
+* {
+  box-sizing: border-box;
+  margin: 0;
+  padding: 0;
+}
+
+body {
+  font-family: 'Roboto', sans-serif;
+  background-color: #f5f5f5;
+}
+
+// Product grid - reusable
+.products-grid {
+  display: grid;
+  grid-template-columns: repeat(auto-fill, minmax(260px, 1fr));
+  gap: 24px;
+  padding: 24px 0;
+}
+
+// Page container
+.page-container {
+  max-width: 1200px;
+  margin: 0 auto;
+  padding: 24px;
+}
+
+// Form container
+.form-container {
+  max-width: 480px;
+  margin: 40px auto;
+  padding: 32px;
+  background: white;
+  border-radius: 12px;
+  box-shadow: 0 4px 20px rgba(0,0,0,0.08);
+}
+
+// Full width form fields
+mat-form-field {
+  width: 100%;
+  margin-bottom: 8px;
+}
+
+// Snackbar success
+.snack-success {
+  background: #4caf50 !important;
+  color: white !important;
+}
+
+// Snackbar error
+.snack-error {
+  background: #f44336 !important;
+  color: white !important;
+}
+
+// Responsive
+@media (max-width: 768px) {
+  .page-container { padding: 16px; }
+  .products-grid {
+    grid-template-columns: repeat(auto-fill, minmax(160px, 1fr));
+    gap: 16px;
+  }
+}
